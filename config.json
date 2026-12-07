@@ -1,22 +1,25 @@
 {
-    "whitelist_users": [
-        1270707861047087166,
-        666532270487633921
-    ],
-    "bad_words": [
-        "ez"
-    ],
-    "spam_words": {
-        ".": {
-            "count": 3,
-            "duration": 60
-        }
-    },
-    "invite_block": {
-        "enabled": false,
-        "log_channel": null,
-        "action": "timeout",
-        "duration": 600
-    },
-    "spam_log_channel": 1578320582934536233
+  "allowed_guild_ids": [
+    1569944919093682186
+  ],
+  "whitelist_users": [
+    1270707061047007166,
+    8665322270487633921
+  ],
+  "bad_words": [
+    "ez"
+  ],
+  "spam_words": {
+    ".": {
+      "count": 3,
+      "duration": 60
+    }
+  },
+  "invite_block": {
+    "enabled": false,
+    "log_channel": null,
+    "action": "timeout",
+    "duration": 600
+  },
+  "spam_log_channel": 1570320582934536233
 }
